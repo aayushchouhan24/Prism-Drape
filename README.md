@@ -4,7 +4,7 @@
 
 ![Prism Drape](preview.webp)
 
-**Live:** https://aayushchouhan-ui.vercel.app/components/prism-drape/
+**Live:** https://aayushchouhan-projects.vercel.app/p/prism-drape/
 
 My Verlet cloth with a thin-film holographic shader: grab and throw it, drop any image to print it on the foil, and tune gravity, wind, pins, film thickness, glitter and light live in the Tweakpane panel. Copy config exports the look.
 
@@ -20,9 +20,9 @@ npm run dev
 npm run build   # production build
 ```
 
-## Part of UI Components
+## Part of Project Collection
 
-Shown with the rest of my effects at [aayushchouhan-ui.vercel.app](https://aayushchouhan-ui.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
+Shown with the rest of my effects at [Project Collection](https://aayushchouhan-projects.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
 
 ---
 
