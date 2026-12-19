@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prism Drape · Aayush Chouhan</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #07070a; }
+    canvas { display: block; touch-action: none; cursor: grab; }
+    canvas.grabbing { cursor: grabbing; }
+    .hint { position: fixed; left: 20px; bottom: 18px; color: #fff8; font: 12px/1.5 ui-monospace, monospace; pointer-events: none; }
+    .hint b { color: #fff; }
+    .drop { position: fixed; inset: 0; display: none; place-items: center; color: #fff; font: 700 22px ui-monospace, monospace; background: #000a; border: 3px dashed #fff6; }
+    .drop.on { display: grid; }
+  </style>
+</head>
+<body>
+  <div class="hint"><b>Prism Drape</b> · drag to grab and throw · drop an image to print it · tweak everything in the panel</div>
+  <div class="drop" id="drop">Drop image to print it on the cloth</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
